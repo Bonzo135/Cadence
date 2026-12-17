@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "cadence",
+  "version": "${version}",
+  "name": "Cadence",
+  "description": "A Spotify-style music player inside Minecraft: library, playlists, albums, likes and a recommendation algorithm.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.cadence.CadenceClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
